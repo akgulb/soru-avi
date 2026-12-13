@@ -10,7 +10,7 @@
 - **Birden çok oyuncu:** Her çocuğun ayrı ilerlemesi, geçmiş oyunları ve yanlış soruları olur.
 - Soru görselindeki küçük yazıları okumak için soruya dokununca görsel büyür.
 
-Veriler yalnızca tablette saklanır, hiçbir sunucuya gönderilmez. İlk açılışta sorular (~25 MB) bir kez indirilir; sonra internet olmadan da çalışır.
+Veriler yalnızca tablette saklanır, hiçbir sunucuya gönderilmez. İlk açılışta sorular (~34 MB) bir kez indirilir; sonra internet olmadan da çalışır.
 
 ## Haftalar hakkında not
 Kitaplarda hafta bilgisi yok. Bu yüzden 1. kitap (1. dönem) 1–18. haftalara, 2. kitap (2. dönem) 19–37. haftalara kitaptaki sırasıyla eşit olarak dağıtıldı. İngilizce de ünite sırasıyla yıla yayıldı. Matematik, Fen ve Hayat Bilgisi ünite ünite ilerler. Türkçede ise sorular kazanımlara göre sıralanmıştır. Okulda işlenen konu sırası birebir tutmayabilir.

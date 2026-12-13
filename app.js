@@ -49,7 +49,7 @@ async function loadQuestions(){
   Q.forEach((q, i) => { QI[q.id] = q; q.ix = i; });
 }
 function getPack(name){
-  if (!packs[name]) packs[name] = fetch('data/'+name+'.bin').then(r => { if(!r.ok) throw new Error(name); return r.arrayBuffer(); })
+  if (!packs[name]) packs[name] = fetch('data/'+name+'.txt?v=3').then(r => { if(!r.ok) throw new Error(name); return r.text(); }).then(t => { const s = atob(t.trim()); const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u.buffer; })
     .catch(e => { delete packs[name]; throw e; });
   return packs[name];
 }
